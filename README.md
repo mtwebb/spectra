@@ -1,4 +1,4 @@
-# Spectrum Viewer
+# Spectra
 
 A terminal-based ASTM G173-03 solar spectrum viewer that renders high-resolution plots using Unicode braille characters.
 
@@ -21,19 +21,19 @@ pip install -e .
 
 ```bash
 # Default: global spectrum, 250-1050nm, color mode
-spectrum
+spectra
 
 # Black and white mode
-spectrum --no-color
+spectra --no-color
 
 # Direct normal irradiance, custom range
-spectrum --component direct --wl-min 300 --wl-max 800
+spectra --component direct --wl-min 300 --wl-max 800
 
 # Extraterrestrial spectrum with custom dimensions
-spectrum --component extraterrestrial --width 120 --height 30
+spectra --component extraterrestrial --width 120 --height 30
 
 # Custom title
-spectrum --title "My Solar Spectrum"
+spectra --title "My Solar Spectrum"
 ```
 
 ## CLI Options
