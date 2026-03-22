@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectrum-viewer"
+version = "0.1.0"
+description = "Terminal-based ASTM G173-03 solar spectrum viewer with braille rendering"
+requires-python = ">=3.9"
+dependencies = [
+    "pvlib",
+    "pandas",
+    "numpy",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+spectrum = "spectrum_viewer.cli:main"
